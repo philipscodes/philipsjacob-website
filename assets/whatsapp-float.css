@@ -10,3 +10,18 @@
   .wa-float .wa-float__link:hover::after{animation-delay:.42s}
 }
 @keyframes wa-float-ripple{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.28);opacity:0}}
+
+/* Decorative full-length presenter shares the fixed contact group; never intercepts clicks. */
+.wa-float .wa-float__presenter {
+  position:absolute;right:58px;bottom:-7px;
+  height:clamp(108px,19vh,154px);width:auto;max-width:104px;
+  object-fit:contain;object-position:right bottom;
+  pointer-events:none;user-select:none;
+  filter:drop-shadow(0 2px 3px rgba(20,20,30,.18));
+}
+@media(max-width:480px){
+  .wa-float .wa-float__presenter{right:53px;bottom:0;height:105px;max-width:62px}
+}
+@media(max-height:360px){
+  .wa-float .wa-float__presenter{height:84px;max-width:54px}
+}
